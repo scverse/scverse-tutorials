@@ -49,7 +49,7 @@ While we do not mandate a specific structure for tutorials, a good tutorial typi
 10. **References**: Any referenced papers should show up in references section.
 11. **Acknowledgements**: All contributing authors and experts should be named.
 
-[link-docs]: https://scverse-tutorials.readthedocs.io/en/latest/
+[link-docs]: https://tutorials.scverse.org/
 [badge-docs]: https://img.shields.io/readthedocs/scverse-tutorials
 [//]: # "numfocus-fiscal-sponsor-attribution"
 

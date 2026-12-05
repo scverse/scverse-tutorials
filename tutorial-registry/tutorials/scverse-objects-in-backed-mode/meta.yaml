@@ -1,7 +1,7 @@
 name: Working with scverse objects in backed mode
 description: |
   Work with .h5ad and .h5mu files without loading the full dataset into memory.
-link: https://scverse-tutorials.readthedocs.io/en/latest/notebooks/scverse_data_backed.html#working-with-scverse-objects-in-backed-mode
+link: https://tutorials.scverse.org/page/notebooks/scverse_data_backed.html#working-with-scverse-objects-in-backed-mode
 primary_category: Data structures
 order: 50
 image: icon.png

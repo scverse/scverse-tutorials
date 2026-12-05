@@ -1,7 +1,7 @@
 name: Getting started with AnnData
 description: |
   Explore the structure and content of single-cell analysis results stored in an .h5ad file.
-link: https://scverse-tutorials.readthedocs.io/en/latest/notebooks/anndata_getting_started.html
+link: https://tutorials.scverse.org/page/notebooks/anndata_getting_started.html
 image: icon.svg
 primary_category: Data structures
 order: 10

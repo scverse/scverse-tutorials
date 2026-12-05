@@ -1,7 +1,7 @@
 name: Preprocessing, clustering and cell-type annotation
 description: |
   Quality control, normalization, feature selection, dimensionality reduction, clustering and cell-type annotation.
-link: https://scverse-tutorials.readthedocs.io/en/latest/notebooks/basic-scrna-tutorial.html
+link: https://tutorials.scverse.org/page/notebooks/basic-scrna-tutorial.html
 image: icon.webp
 primary_category: scRNA-seq
 order: 10
