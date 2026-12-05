@@ -1,7 +1,7 @@
 name: Compositional analysis
 description: |
   Compositional analysis at cell identity cluster level, for known cell types or states affected by perturbations.
-link: https://www.sc-best-practices.org/conditions/compositional.html
+link: https://www.sc-best-practices.org/conditions/compositional
 image: icon.png
 primary_category: scRNA-seq
 order: 70
