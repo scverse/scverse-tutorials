@@ -23,14 +23,9 @@ optional-dependencies.docs = [
   # For notebooks
   "ipykernel",
   "ipython",
-  "myst-nb>=1.1",
-  "sphinx>=9",
-  "sphinx-autodoc-typehints",
-  "sphinx-book-theme>=1.1",
-  "sphinx-copybutton",
+  "scverse-doc[full]>=0.5",
   "sphinx-issues>=5.0.1",
   "sphinxcontrib-bibtex>=1",
-  "sphinxext-opengraph",
 ]
 optional-dependencies.registry = [ "httpx", "jsonschema", "pillow", "pyyaml" ]
 urls.Documentation = "https://scverse.org/scverse-tutorials"

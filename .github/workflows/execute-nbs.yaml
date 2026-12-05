@@ -21,14 +21,14 @@ jobs:
     permissions:
       contents: write # Allow GH actions to push changes to repo
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           repository: ${{ github.event.pull_request.head.repo.full_name }}
           ref: ${{ github.head_ref }}
           filter: blob:none
           fetch-depth: 0
       - name: Cache conda
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         env:
           # Increase this value to reset cache if env file has not changed
           CACHE_NUMBER: 0
@@ -36,14 +36,14 @@ jobs:
           path: ~/conda_pkgs_dir
           key: ${{ runner.os }}-conda-${{ env.CACHE_NUMBER }}-${{ hashFiles('environment.yml') }}
       - name: Cache notebooks
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         env:
           # Increase this value to reset cache if env file has not changed
           CACHE_NUMBER: 0
         with:
           path: .jupyter_cache
           key: ${{ runner.os }}-conda-${{ env.CACHE_NUMBER }}-${{ hashFiles('environment.yml') }}
-      - uses: conda-incubator/setup-miniconda@v4
+      - uses: conda-incubator/setup-miniconda@v4.1.0
         with:
           activate-environment: tutorials
           channel-priority: flexible
@@ -83,6 +83,6 @@ jobs:
             jcache notebook merge $f $f
           done
 
-      - uses: stefanzweifel/git-auto-commit-action@v7
+      - uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:
           commit_message: Render notebooks
