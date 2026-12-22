@@ -12,7 +12,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
         - 'conda-incubator/setup-miniconda@v4.1.0'
-        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
+        - 'stefanzweifel/git-auto-commit-action@v7.3.1'
     '.github/workflows/make-tutorials-json.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/deploy-pages@v5.0.1'
@@ -66,8 +66,8 @@ dependencies:
         commit: 'sha1-be893c923ea9cf1cf7cd510fbdde27c7e18cbdcb'
         owner_id: 68608217
         repo_id: 228279841
-    'stefanzweifel/git-auto-commit-action@v7.2.1':
-        ref: 'v7.2.1'
-        commit: 'sha1-d0b01107b5db882071f96de5dd4b54961ea93f4c'
+    'stefanzweifel/git-auto-commit-action@v7.3.1':
+        ref: 'v7.3.1'
+        commit: 'sha1-ba8f12b1ba51822476f48735ae8e6308bd9f8be6'
         owner_id: 1080923
         repo_id: 191163758

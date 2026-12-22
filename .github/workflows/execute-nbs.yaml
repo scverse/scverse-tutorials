@@ -99,7 +99,7 @@ jobs:
           id=$(gh api "users/${SLUG}%5Bbot%5D" --jq .id)
           echo "name=${SLUG}[bot]" >> "$GITHUB_OUTPUT"
           echo "email=${id}+${SLUG}[bot]@users.noreply.github.com" >> "$GITHUB_OUTPUT"
-      - uses: stefanzweifel/git-auto-commit-action@v7.2.1
+      - uses: stefanzweifel/git-auto-commit-action@v7.3.1
         with:
           commit_message: Render notebooks
           commit_user_name: ${{ steps.bot.outputs.name }}
