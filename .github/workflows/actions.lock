@@ -10,6 +10,7 @@ workflows:
     '.github/workflows/execute-nbs.yaml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
+        - 'actions/create-github-app-token@v3.4.0'
         - 'conda-incubator/setup-miniconda@v4.1.0'
         - 'stefanzweifel/git-auto-commit-action@v7.3.1'
     '.github/workflows/make-tutorials-json.yml':
@@ -28,6 +29,11 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
+    'actions/create-github-app-token@v3.4.0':
+        ref: 'v3.4.0'
+        commit: 'sha1-f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
+        owner_id: 44036562
+        repo_id: 642580244
     'actions/deploy-pages@v5.0.1':
         ref: 'v5.0.1'
         commit: 'sha1-368f82528645a54fb793d4d04e342629a3f51346'
